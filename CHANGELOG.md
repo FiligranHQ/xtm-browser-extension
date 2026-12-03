@@ -5,6 +5,11 @@ All notable changes to the Filigran XTM Browser Extension will be documented in 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0] - 2026-12-03
+
+### Changed
+- **First Stable Release**: Same code as 0.1.1, released as the first stable version of the extension
+
 ## [0.1.1] - 2026-12-03
 
 ### Added
@@ -479,6 +484,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Side panel for scan results
 - Options page for advanced settings
 
+[1.0.0]: https://github.com/FiligranHQ/xtm-browser-extension/compare/v0.1.1...v1.0.0
 [0.1.1]: https://github.com/FiligranHQ/xtm-browser-extension/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/FiligranHQ/xtm-browser-extension/compare/v0.0.23...v0.1.0
 [0.0.23]: https://github.com/FiligranHQ/xtm-browser-extension/compare/v0.0.22...v0.0.23

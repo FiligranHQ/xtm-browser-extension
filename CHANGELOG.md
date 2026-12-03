@@ -5,6 +5,25 @@ All notable changes to the Filigran XTM Browser Extension will be documented in 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-03
+
+### Added
+- **Container Creation Failures**: When some entities fail to be created with a container, the failure is shown to the user instead of passing silently (#175)
+
+### Fixed
+- **AI Features Hidden on Enterprise Platforms**: The XTM One edition is read from `agentic_enabled` / `edition` instead of the retired `deployment_tier`, so a platform inheriting Enterprise Edition from a connected OpenCTI / OpenAEV no longer reads as Community with every AI feature hidden (#216)
+- **Draft Mode for Observables**: Observables are created in the draft workspace when draft mode is enabled (#181)
+- **Observable Value Filters**: Lookups use the right field key for each observable type (#176)
+- **PDF Snapshot Images**: Images that need the background script to bypass CORS were missing from PDF snapshots, because the generator misread the background response (#234)
+
+### Security
+- **Untrusted HTML and URL Sinks**: Page HTML is sanitized before reaching `innerHTML`, including the fallback extractor (non-video iframes removed), and platform/page URLs are scheme-checked or opened through the tabs API (#205, #234)
+- **PDF Scanner URL**: The PDF scanner only opens `http(s)`, `file:` and `blob:` URLs, checked before its tab is created (#234)
+- **PDF Fallback HTML**: Article HTML is sanitized with DOMPurify before being injected during PDF generation (#200)
+- **pdfjs-dist 6.x**: Upgraded `pdfjs-dist` to 6.x for GHSA-hq66-cqwq-w95j (#205)
+- **DOMPurify**: Updated `dompurify` to 3.4.15 (#212)
+- **CI Hardening**: Pinned third-party GitHub Actions, disabled persisted checkout credentials and generated CI platform credentials per run (#201, #205)
+
 ## [0.1.0] - 2026-06-29
 
 ### ⚠ BREAKING CHANGE
@@ -460,6 +479,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Side panel for scan results
 - Options page for advanced settings
 
+[0.1.1]: https://github.com/FiligranHQ/xtm-browser-extension/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/FiligranHQ/xtm-browser-extension/compare/v0.0.23...v0.1.0
 [0.0.23]: https://github.com/FiligranHQ/xtm-browser-extension/compare/v0.0.22...v0.0.23
 [0.0.22]: https://github.com/FiligranHQ/xtm-browser-extension/compare/v0.0.21...v0.0.22

@@ -13,6 +13,16 @@ See .github/LABELS.md for the full taxonomy.
 *
 *
 
+### Specification
+
+<!-- The approved RFC this pull request implements, the slice of its delivery plan it delivers and the
+     acceptance criteria it covers - a bug fix too: its RFC has no PRD. Never copy the RFC's content here.
+     Checked by FEP-0001's checker. -->
+
+Implements: RFC-XXXX-NNNN MS-001 (AC-001, AC-002)
+
+- Feature flag: `<key>` (default off) — or — none
+
 ### Related issues
 
 <!-- This PR must be linked to an issue. Use a closing keyword. -->
@@ -31,6 +41,9 @@ See .github/LABELS.md for the full taxonomy.
 - [ ] I tested the code for its functionality
 - [ ] I added/updated the relevant documentation
 - [ ] Where necessary, I refactored code to improve the overall quality
+- [ ] Tests cover the acceptance criteria (or the bug reproduction) listed above
+- [ ] The code agrees with its RFC — or the RFC is amended first; the Principal checks it until the conformance judge exists
+- [ ] Nothing confidential from the specification is copied into this pull request
 
 ### Further comments
 
